@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, serif;
+  --font-body: "Lora", Georgia, serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-paper: #F6F2EA;
+  --color-sheet: #FCF9F4;
+  --color-linen: #ECE5D8;
+  --color-rule: #DED6C6;
+  --color-rule-strong: #C9BEA9;
+  --color-ink: #231F1B;
+  --color-ink-soft: #4F473E;
+  --color-ink-muted: #6B6257;
+  --color-coral: #C94A2F;
+  --color-coral-hover: #AC3C24;
+  --color-coral-tint: #FCEEE9;
+  --color-bronze: #7A5434;
+  --color-bronze-tint: #F4EDE4;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--color-paper);
+    background-image: radial-gradient(rgba(107, 98, 87, 0.06) 0.75px, transparent 0.75px);
+    background-size: 24px 24px;
+    color: var(--color-ink);
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  button, a, input, textarea, select {
+    &:focus-visible {
+      outline: 2px solid var(--color-coral);
+      outline-offset: 2px;
+    }
+  }
+}
+
+.ruled-notebook {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent,
+    transparent 31px,
+    rgba(201, 190, 169, 0.45) 31px,
+    rgba(201, 190, 169, 0.45) 32px
+  );
+  line-height: 32px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

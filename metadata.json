@@ -1,0 +1,6 @@
+{
+  "name": "Quaderno d'Inglese",
+  "description": "Taccuino interattivo gratuito per la pratica quotidiana dell'inglese con routine settimanale, link verificati, esercizi interattivi, routine mindfulness e Diario di Bordo in italiano.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
